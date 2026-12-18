@@ -43,14 +43,15 @@ The XIAO RP2040 sits at the edge of the PCB so its USB-C port hangs out past the
 
 
 ## Bill of materials
-- 1x Seeed XIAO RP2040
-- 2x single 8x8 MAX7219 module
-- 1x 74AHCT125 (SOIC-14)
-- 1x 10 uF capacitor (0805)
-- 1x 100 nF capacitor (0805)
-- 1x push button (6 mm)
-- 1x passive buzzer
-- 1x 5-pin male header (J1)
+| Item | Qty | Supplier | Cost/Item | Total Cost |
+|---|---:|---|---:|---:|
+| XIAO RP2040 (U1) | 1 | AliExpress | $7.60 | $7.60 |
+| MAX7219 8x8 LED Matrix | 1 | Daraz | $5.08 | $5.08 |
+| 5-Pin Header Connector (J1) | 1 | ElectronicsHub | $0.04 | $0.04 |
+| PCB | 1 | JLCPCB | $2.00 | $2.00 |
+| Passive Buzzer, 2-pin | 1 | Daraz | $1.95 | $1.95 |
+| SN74AHCT125DR SOIC-14 | 1 | Daraz | $4.24 | $4.24 |
+| **Estimated Total Shipping** |  |  |  | **$12.09** |
 
 ## Firmware
 
