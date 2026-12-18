@@ -1,7 +1,8 @@
 ## EyeDoro!
 
 [![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/<OWNER>/<REPOSITORY>/tree/main/pcb)
-![3d front](assets/3d%20front.png)
+<img width="1300" height="762" alt="Screenshot 2026-12-18 163250" src="https://github.com/user-attachments/assets/f129d3c8-29fd-4bdd-904f-539b096953d2" />
+
 
 Eyedoro is a desk buddy with two robot eyes that works as a Pomodoro study timer. Press the button to start a 25 minute work session. While you work, the eyes look around as if they are watching over you. When time is up, a beep plays and the eyes fall asleep for a 5 minute break, then a lower beep wakes them up.
 
@@ -15,12 +16,11 @@ with buttons and buzzers, and making different components work together.
 - **Wake-Up Alert:** After the break ends, a lower-pitched beep plays and the robot wakes up, ready for another study session.
 - **Pause/Resume:** Press the button during a session to pause the timer, and press it again to resume.
 
-A Seeed XIAO RP2040 drives two 8x8 MAX7219 LED matrix modules (the eyes) over SPI. A 74AHCT125 level shifter turns the XIAO's 3.3 V signals into the 5 V signals the MAX7219 needs. A button starts and pauses the timer and a passive buzzer plays the alerts.
+A Seeed XIAO RP2040 drives the two robot eyes over SPI. [Option A: Each eye is a single 8x8 MAX7219 module, chained one after the other.] [Option B: The eyes are two of the four blocks on one 4-in-1 MAX7219 module.] A 74AHCT125 level shifter turns the XIAO's 3.3 V signals into the 5 V signals the MAX7219 needs. A button starts and pauses the timer, and a passive buzzer plays the alerts.
 
 ### Technical Details
 - **Microcontroller:** Seeed Studio XIAO RP2040
-- **Displays:** 2 × MAX7219 8×8 LED Matrix Modules
-- **Communication:** SPI
+- **1 × 4-in-1 MAX7219 module (2 of 4 blocks used)- **Communication:** SPI
 - **Level Shifter:** 74AHCT125 (3.3V to 5V)
 - **Input:** Push Button
 - **Audio:** Passive Buzzer
@@ -28,15 +28,19 @@ A Seeed XIAO RP2040 drives two 8x8 MAX7219 LED matrix modules (the eyes) over SP
 - **Timer:** `millis()`-based countdown
 - **Sound Generation:** `tone()` function
 
+The XIAO RP2040 sits at the edge of the PCB so its USB-C port hangs out past the board. That way a cable plugs in directly without the board getting in the way. The 3D view below shows this. The display connector (J1) is a 5-pin socket for the MAX7219 module's input (VCC, GND, DIN, CS, CLK).
+
 ## PCB
-![PCB layout](assets/pcb.png)
+<img width="1190" height="767" alt="Screenshot 2026-12-18 163228" src="https://github.com/user-attachments/assets/e1263574-5504-4ca4-bbfe-10934af251ce" />
+
 
 ## Schematic
 ![Schematic](assets/schematic.png)
 
 ## 3D view
-![3d front](assets/3d%20front.png)
-![3d back](assets/3d%20back.png)
+<img width="1300" height="762" alt="Screenshot 2026-12-18 163250" src="https://github.com/user-attachments/assets/d0ae0562-661f-4b4f-bacd-fee4f1691d11" />
+<img width="1387" height="822" alt="Screenshot 2026-12-18 201400" src="https://github.com/user-attachments/assets/33241f59-e362-40c2-8214-1203c27189dd" />
+
 
 ## Bill of materials
 - 1x Seeed XIAO RP2040
