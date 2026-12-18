@@ -39,7 +39,7 @@ Added a buzzer on D1 for the timer sounds. The guide has no buzzer wiring so tha
 
 ![Screenshot 2026-11-01 163015](https://halflife.hackclub-assets.com/sessions/gfWl2tMDbbFllUPCOWxRpQb4XDb3SDLx/1cc899e8954aca7dd5c5f7667b21343d9d753e2d0c40569f59c681d6e0bc5c26.png)
 
-The level shifter
+The level shifter 
 The guide's Route A has the XIAO straight through to the module via the steps and pin table. The Schematic checks list however states that the MAX7219 requires at least 3.5V for a logic high and the XIAO only puts out 3.3V so it says to add a level shifter. That step is in the Route B section so I wasn't sure but I went with the safety check and added a 74AHCT125 (powered from 5V), with its OE pins to GND and its own 100nF capacitor. DIN, CLK and CS all go through it.
 
 ![Screenshot 2026-11-01 163056](https://halflife.hackclub-assets.com/sessions/gfWl2tMDbbFllUPCOWxRpQb4XDb3SDLx/7dd219bc344adf59f4f8f1142468e0dbbf3d64063b68a4d048d4c35dd4e81d36.png)
